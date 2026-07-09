@@ -1,0 +1,81 @@
+ACME CORP EMPLOYEE HANDBOOK (SAMPLE)
+=====================================
+
+SECTION 1: REMOTE WORK POLICY
+Employees may work remotely up to 3 days per week, subject to manager approval.
+Remote work requests must be submitted through the HR portal at least 5 business
+days in advance. Employees working remotely are expected to be available during
+core hours (10am-4pm local time) and to attend all scheduled meetings with video
+enabled unless a documented exception applies. Home office stipends of $500/year
+are available for remote employees to cover ergonomic equipment, though receipts
+must be submitted within 60 days of purchase. Internet reimbursement is capped at
+$50/month and requires a monthly expense report.
+
+SECTION 2: PAID TIME OFF
+Full-time employees accrue 15 days of PTO per year during their first two years
+of employment, increasing to 20 days after two years and 25 days after five years.
+PTO accrues monthly and unused PTO up to 5 days may roll over into the following
+calendar year; anything beyond 5 days is forfeited unless local law requires
+otherwise. Sick leave is tracked separately from PTO and totals 10 days per year,
+non-accruing (i.e., it resets each January 1st and does not roll over). Employees
+must provide at least 2 weeks notice for planned PTO exceeding 3 consecutive days,
+except in the case of documented emergencies.
+
+SECTION 3: EXPENSE REIMBURSEMENT
+All business expenses must be submitted through the Concur expense system within
+30 days of the expense being incurred. Expenses over $75 require an itemized
+receipt; expenses under $75 may use a credit card statement as documentation.
+Travel expenses including flights, hotels, and ground transportation are
+reimbursable when pre-approved by a manager. Meals during business travel are
+reimbursed up to $75/day for domestic travel and $100/day for international
+travel. Alcohol is not reimbursable except in the context of approved client
+entertainment, capped at $150 per event with prior written approval.
+
+SECTION 4: PERFORMANCE REVIEWS
+Performance reviews occur twice annually, in June and December. Each review
+includes a self-assessment, manager assessment, and for senior roles, 360-degree
+peer feedback. Ratings use a 5-point scale ranging from "Does Not Meet
+Expectations" to "Significantly Exceeds Expectations." Compensation adjustments
+tied to performance reviews are typically communicated within 4 weeks of the
+review cycle closing. Employees who receive a rating below "Meets Expectations"
+are placed on a Performance Improvement Plan (PIP) with clearly defined goals and
+a 60-90 day timeline for reassessment.
+
+SECTION 5: PARENTAL LEAVE
+Birthing parents are eligible for 16 weeks of paid parental leave. Non-birthing
+parents and adoptive parents are eligible for 10 weeks of paid parental leave.
+Leave must be taken within 12 months of the birth or adoption and can be split
+into two blocks of at least 2 weeks each, subject to manager approval. Parental
+leave runs concurrently with any applicable statutory leave (e.g., FMLA in the
+United States) rather than in addition to it. Employees on parental leave
+continue to accrue PTO and retain full benefits eligibility during the leave
+period.
+
+SECTION 6: EQUIPMENT AND IT POLICY
+New employees receive a company laptop, monitor, and standard peripherals within
+their first week. Laptop refresh cycles are every 3 years for standard roles and
+every 2 years for engineering roles with heavy compute needs. All company
+equipment must be returned within 10 business days of employment termination;
+failure to do so may result in a deduction from final pay where legally
+permitted. Personal use of company equipment for incidental, non-commercial
+purposes (checking personal email, light browsing) is permitted but excessive
+personal use may be flagged by IT security monitoring.
+
+SECTION 7: CODE OF CONDUCT
+All employees are expected to treat colleagues, clients, and partners with
+respect and professionalism. Harassment, discrimination, and retaliation of any
+kind are strictly prohibited and should be reported to HR or through the
+anonymous ethics hotline. Conflicts of interest, including outside employment
+that competes with or interferes with company duties, must be disclosed to a
+manager or HR within 30 days of the conflict arising. Confidential company
+information, including but not limited to unreleased product plans, financial
+results, and customer data, must not be shared externally without explicit
+authorization.
+
+SECTION 8: LEARNING AND DEVELOPMENT
+Employees have access to a $2,000 annual learning budget for courses,
+certifications, conferences, and books relevant to their role. Manager approval
+is required for expenses over $500 or for conference attendance requiring travel.
+Internal mentorship programs are available and employees are encouraged to spend
+up to 4 hours per month on mentorship activities, whether as a mentor or mentee,
+counted as regular work time rather than personal time.
